@@ -1,0 +1,16 @@
+{
+  "name": "Catatan Tensi Harian",
+  "short_name": "Catatan Tensi",
+  "description": "Pencatat tekanan darah harian dengan grafik, ringkasan, dan cetak.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#bfd1f5",
+  "theme_color": "#bfd1f5",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
